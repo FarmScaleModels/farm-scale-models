@@ -59,12 +59,16 @@ content:
           - name: show
             label: Show Hero Section
             type: boolean
+          - name: backgroundImage
+            label: Hero Background Image (1600 × 900 px, 16:9, under 300 KB)
+            type: image
           - name: heading
             label: Hero Heading
             type: string
           - name: subtext
             label: Hero Subtext
             type: text
+
       - name: intro
         label: Intro Section ("Explore The Collection")
         type: object
@@ -119,13 +123,13 @@ content:
             label: Project Code & Subtitle
             type: string
           - name: leftImage
-            label: Left Image (Artist's Impression)
+            label: Left Image — Artist's Impression (1200 × 900 px, 4:3)
             type: image
           - name: leftCaption
             label: Left Image Caption
             type: string
           - name: rightImage
-            label: Right Image (3D / Finished Model)
+            label: Right Image — 3D / Finished Model (1200 × 900 px, 4:3)
             type: image
           - name: rightCaption
             label: Right Image Caption
@@ -200,7 +204,7 @@ content:
             label: Show Photo
             type: boolean
           - name: image
-            label: Photo
+            label: Photo (1200 × 900 px, 4:3)
             type: image
           - name: title
             label: Model / Project Name
@@ -229,7 +233,7 @@ content:
             label: Show Model
             type: boolean
           - name: image
-            label: Model Photo
+            label: Model Photo (1000 × 750 px, 4:3)
             type: image
           - name: title
             label: Model Name

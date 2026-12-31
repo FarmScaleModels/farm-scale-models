@@ -865,3 +865,57 @@ footer p {
     }
 
 }
+/* =========================================
+   IPHONE 16 & MOBILE PERFORMANCE OPTIMISATION
+========================================= */
+
+.hero-text {
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+}
+
+footer {
+    padding-bottom: calc(40px + env(safe-area-inset-bottom));
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 36px 16px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero {
+        height: 58vh;
+        min-height: 360px;
+        padding: 0 16px;
+    }
+
+    .hero-text {
+        padding: 20px 22px;
+        max-width: 100%;
+    }
+
+    .hero-text h2 {
+        font-size: 1.85rem;
+    }
+
+    .content,
+    .cards {
+        margin: 50px auto;
+    }
+
+    .featured-project {
+        padding: 60px 16px;
+    }
+
+    .featured-project h2 {
+        font-size: 2.1rem;
+    }
+
+    .quote p {
+        font-size: 1.9rem;
+    }
+}

@@ -132,14 +132,18 @@
             ].join('');
           }
 
-          if (data.hero) {
+            if (data.hero) {
             const hEl = document.getElementById('hero-section');
             if (data.hero.show === false) hEl.style.display = 'none';
             else {
+              if (data.hero.backgroundImage) {
+                hEl.style.backgroundImage = `linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('${cleanPath(data.hero.backgroundImage)}')`;
+              }
               if (data.hero.heading) document.getElementById('hero-heading').textContent = data.hero.heading;
               if (data.hero.subtext) document.getElementById('hero-subtext').textContent = data.hero.subtext;
             }
           }
+
 
           if (data.intro) {
             const iEl = document.getElementById('intro-section');

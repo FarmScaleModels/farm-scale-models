@@ -15,8 +15,9 @@
     "showGallery": true,
     "showContact": true
   },
-  "hero": {
+   "hero": {
     "show": true,
+    "backgroundImage": "/images/hills.jpeg",
     "heading": "British Farm Buildings In Miniature",
     "subtext": "Inspired by rural architecture, agricultural heritage and the working countryside."
   },
