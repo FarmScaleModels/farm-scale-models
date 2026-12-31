@@ -1,0 +1,18 @@
+{
+  "heading": "Gallery",
+  "intro": "Photographs of current projects and completed models.",
+  "photos": [
+    {
+      "show": true,
+      "image": "/images/home-farm-collection.jpg",
+      "title": "The Home Farm Collection (FC-001)",
+      "caption": "1:32 Digital Model"
+    },
+    {
+      "show": true,
+      "image": "/images/cherrytreefarm.jpg",
+      "title": "Cherry Tree Farm (FC-002)",
+      "caption": "1:32 Digital Model"
+    }
+  ]
+}

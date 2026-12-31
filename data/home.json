@@ -1,0 +1,98 @@
+{
+  "established": "ESTABLISHED 2026",
+  "brandTitle": "FarmCraft Models",
+  "brandTagline": "Britain's Countryside in Miniature",
+  "socialLinks": {
+    "instagram": "https://instagram.com",
+    "pinterest": "https://pinterest.com",
+    "youtube": "https://youtube.com"
+  },
+  "navigation": {
+    "showHome": true,
+    "showBuildings": true,
+    "showMachinery": true,
+    "showCommissions": true,
+    "showGallery": true,
+    "showContact": true
+  },
+  "hero": {
+    "show": true,
+    "heading": "British Farm Buildings In Miniature",
+    "subtext": "Inspired by rural architecture, agricultural heritage and the working countryside."
+  },
+  "intro": {
+    "show": true,
+    "heading": "Explore The Collection",
+    "body": "Inspired by the barns, machinery sheds and working farmyards that have shaped Britain's countryside for generations.\n\nExplore our collection of traditional farm buildings, agricultural machinery and bespoke commissions."
+  },
+  "categoryCards": [
+    {
+      "show": true,
+      "title": "Farm Buildings",
+      "description": "Traditional barns, cattle sheds, grain stores and countryside workshops.",
+      "linkText": "View Collection →",
+      "linkUrl": "buildings.html"
+    },
+    {
+      "show": true,
+      "title": "Model Machinery",
+      "description": "Classic tractors, trailers and agricultural equipment inspired by working farms.",
+      "linkText": "View Collection →",
+      "linkUrl": "machinery.html"
+    },
+    {
+      "show": true,
+      "title": "Custom Commissions",
+      "description": "Coming Soon\n\nCustom-built models based on your own family farm or estate.",
+      "linkText": "Learn More →",
+      "linkUrl": "commissions.html"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "show": true,
+      "themeClass": "home-farm",
+      "label": "FROM THE DRAWING BOARD",
+      "title": "The Home Farm Collection",
+      "subtitle": "Project FC-001 | Traditional Farm Buildings",
+      "leftImage": "/images/home-farm-impression.jpg",
+      "leftCaption": "Artist's Impression",
+      "rightImage": "/images/home-farm-collection.jpg",
+      "rightCaption": "1:32 Digital Model",
+      "description": "Introducing the Home Farm Collection, our first original series of digitally designed agricultural buildings.\n\nInspired by the traditional barns, machinery sheds and working farmyards of rural Britain, this collection celebrates the character and craftsmanship of Britain's agricultural heritage.\n\nCurrently in development, these models will be refined through further 3D modelling and prototyping.",
+      "status": "IN DEVELOPMENT | FC-001",
+      "buttonText": "Explore The Collection →",
+      "buttonUrl": "buildings.html"
+    },
+    {
+      "show": true,
+      "themeClass": "cherry-tree",
+      "label": "LATEST FROM THE WORKSHOP",
+      "title": "Cherry Tree Farm",
+      "subtitle": "Project FC-002 | Traditional Farmyard",
+      "leftImage": "/images/cherry-tree-farm-illustration.png",
+      "leftCaption": "Artist's Impression",
+      "rightImage": "/images/cherrytreefarm.jpg",
+      "rightCaption": "1:32 Digital Model",
+      "description": "Introducing Cherry Tree Farm, our latest original 3D farmyard design.\n\nFeaturing a collection of traditional agricultural buildings arranged around an enclosed courtyard, this project explores the character and layout of Britain's working farms.\n\nCurrently in development, Cherry Tree Farm will be refined through further 3D modelling and future prototyping.",
+      "status": "IN DEVELOPMENT | FC-002",
+      "buttonText": "Explore Our Farm Buildings →",
+      "buttonUrl": "buildings.html"
+    }
+  ],
+  "process": {
+    "show": true,
+    "heading": "The Craft Behind The Model",
+    "intro": "Every FarmCraft model begins as an idea before being developed into a finished scale model.",
+    "steps": [
+      { "number": "1", "title": "Research", "description": "Gathering references, measurements and photographs from real agricultural buildings and landscapes." },
+      { "number": "2", "title": "3D Modelling", "description": "Creating digital models to ensure accurate scale and proportions." },
+      { "number": "3", "title": "Prototyping", "description": "Building card prototypes and test assemblies to refine the design." },
+      { "number": "4", "title": "Finishing", "description": "Producing the final model ready for display, collection or layout use." }
+    ]
+  },
+  "quote": {
+    "show": true,
+    "text": "\"Built by hand. Inspired by tradition.\""
+  }
+}
