@@ -9,7 +9,7 @@
   },
   "navigation": {
     "showHome": true,
-    "showBuildings": false,
+    "showBuildings": true,
     "showMachinery": false,
     "showCommissions": false,
     "showGallery": true,
