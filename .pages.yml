@@ -247,3 +247,104 @@ content:
           - name: status
             label: Status (e.g. In Development / Available)
             type: string
+  - name: buildings_page
+    label: Buildings Page
+    path: data/buildings.json
+    type: file
+    fields:
+      - name: subtitle
+        label: Header Subtitle
+        type: string
+      - name: heading
+        label: Page Heading
+        type: string
+      - name: intro
+        label: Intro Paragraphs
+        type: text
+      - name: items
+        label: Farm Building Models (+ Add Building)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show Building on Site
+            type: boolean
+          - name: image
+            label: Building Photo (1000 × 750 px, 4:3)
+            type: image
+          - name: title
+            label: Building Name
+            type: string
+          - name: scale
+            label: Scale (e.g. 1:32)
+            type: string
+          - name: dimensions
+            label: Footprint / Dimensions
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: status
+            label: Status (e.g. In Development / Available)
+            type: string
+
+  - name: commissions_page
+    label: Commissions Page
+    path: data/commissions.json
+    type: file
+    fields:
+      - name: subtitle
+        label: Header Subtitle
+        type: string
+      - name: heading
+        label: Page Heading
+        type: string
+      - name: body
+        label: Paragraphs
+        type: text
+      - name: showButton
+        label: Show Action Button
+        type: boolean
+      - name: buttonText
+        label: Button Label
+        type: string
+      - name: buttonUrl
+        label: Button Link
+        type: string
+
+  - name: contact_page
+    label: Contact Page
+    path: data/contact.json
+    type: file
+    fields:
+      - name: subtitle
+        label: Header Subtitle
+        type: string
+      - name: locationLine
+        label: Top-Right Workshop Address
+        type: text
+      - name: heading
+        label: Letter Heading
+        type: string
+      - name: introText
+        label: Letter Intro Paragraph
+        type: text
+      - name: formAction
+        label: Form Action URL (Formspree or Web3Forms link)
+        type: string
+      - name: namePlaceholder
+        label: Name Field Placeholder
+        type: string
+      - name: emailPlaceholder
+        label: Email Field Placeholder
+        type: string
+      - name: messagePlaceholder
+        label: Message Box Placeholder
+        type: string
+      - name: buttonText
+        label: Send Button Text
+        type: string
+      - name: signature
+        label: Letter Sign-Off
+        type: text
+           

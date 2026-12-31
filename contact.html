@@ -1,88 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Contact | FarmCraft Models</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Contact | FarmCraft Models</title>
+    <link rel="stylesheet" href="css/style.css?v=4">
+    <link href="https://googleapis.com" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
+    <header>
+        <p id="brand-est" class="est">ESTABLISHED 2026</p>
+        <h1 id="brand-title">FarmCraft Models</h1>
+        <p id="page-subtitle" class="subtitle">Contact The Workshop</p>
+    </header>
 
-<p class="est">ESTABLISHED 2026</p>
+    <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="buildings.html">Buildings</a>
+        <a href="machinery.html">Machinery</a>
+        <a href="commissions.html">Commissions</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-<h1>FarmCraft Models</h1>
+    <section class="contact">
+        <div class="letter">
+            <p id="letter-date" class="letter-date">FarmCraft Workshop,<br>Denmark</p>
+            <h2 id="letter-heading">A Letter From The Workshop</h2>
+            <p id="letter-text" class="letter-text">
+                Whether you're interested in a traditional farm building,
+                agricultural machinery, or a future custom commission,
+                I'd be delighted to hear from you.
+            </p>
 
-<p class="subtitle">
-Contact The Workshop
-</p>
+            <form id="contact-form" action="#" method="POST">
+                <input id="input-name" type="text" name="name" placeholder="Your Name" required>
+                <input id="input-email" type="email" name="email" placeholder="Your Email Address" required>
+                <textarea id="input-message" name="message" rows="8" placeholder="Write your letter here..." required></textarea>
+                <button id="submit-btn" type="submit">Send Letter</button>
+            </form>
 
-</header>
+            <p id="letter-signature" class="signature">Yours faithfully,<br><br>FarmCraft Models</p>
+        </div>
+    </section>
 
-<nav>
+    <footer>
+        <p id="footer-title">FarmCraft Models</p>
+        <p id="footer-tagline">Britain's Countryside In Miniature</p>
+    </footer>
 
-<a href="index.html">Home</a>
-<a href="buildings.html">Buildings</a>
-<a href="machinery.html">Machinery</a>
-<a href="commissions.html">Commissions</a>
-<a href="gallery.html">Gallery</a>
-<a href="contact.html">Contact</a>
+    <script>
+      fetch('./data/home.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(home => {
+          if (home.established) document.getElementById('brand-est').textContent = home.established;
+          if (home.brandTitle) {
+            document.getElementById('brand-title').textContent = home.brandTitle;
+            document.getElementById('footer-title').textContent = home.brandTitle;
+          }
+          if (home.brandTagline) document.getElementById('footer-tagline').textContent = home.brandTagline;
+          if (home.navigation) {
+            const n = home.navigation;
+            document.getElementById('main-nav').innerHTML = [
+              n.showHome !== false ? '<a href="index.html">Home</a>' : '',
+              n.showBuildings !== false ? '<a href="buildings.html">Buildings</a>' : '',
+              n.showMachinery !== false ? '<a href="machinery.html">Machinery</a>' : '',
+              n.showCommissions !== false ? '<a href="commissions.html">Commissions</a>' : '',
+              n.showGallery !== false ? '<a href="gallery.html">Gallery</a>' : '',
+              n.showContact !== false ? '<a href="contact.html">Contact</a>' : ''
+            ].join('');
+          }
+        });
 
-</nav>
-
-<section class="contact">
-
-    <div class="letter">
-
-        <p class="letter-date">
-            FarmCraft Workshop,
-            <br>
-            Denmark
-        </p>
-
-        <h2>A Letter From The Workshop</h2>
-
-        <p class="letter-text">
-            Whether you're interested in a traditional farm building,
-            agricultural machinery, or a future custom commission,
-            I'd be delighted to hear from you.
-        </p>
-
-        <form>
-
-            <input type="text" placeholder="Your Name">
-
-            <input type="email" placeholder="Your Email Address">
-
-            <textarea rows="8" placeholder="Write your letter here..."></textarea>
-
-            <button type="submit">
-                Send Letter
-            </button>
-
-        </form>
-
-        <p class="signature">
-            Yours faithfully,
-            <br><br>
-            FarmCraft Models
-        </p>
-
-    </div>
-
-</section>
-
-<footer>
-
-<p>FarmCraft Models</p>
-<p>Britain's Countryside In Miniature</p>
-
-</footer>
+      fetch('./data/contact.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(data => {
+          if (data.subtitle) document.getElementById('page-subtitle').textContent = data.subtitle;
+          if (data.locationLine) document.getElementById('letter-date').innerHTML = data.locationLine.replace(/\n/g, '<br>');
+          if (data.heading) document.getElementById('letter-heading').textContent = data.heading;
+          if (data.introText) document.getElementById('letter-text').textContent = data.introText;
+          if (data.formAction) document.getElementById('contact-form').action = data.formAction;
+          if (data.namePlaceholder) document.getElementById('input-name').placeholder = data.namePlaceholder;
+          if (data.emailPlaceholder) document.getElementById('input-email').placeholder = data.emailPlaceholder;
+          if (data.messagePlaceholder) document.getElementById('input-message').placeholder = data.messagePlaceholder;
+          if (data.buttonText) document.getElementById('submit-btn').textContent = data.buttonText;
+          if (data.signature) document.getElementById('letter-signature').innerHTML = data.signature.replace(/\n/g, '<br>');
+        });
+    </script>
 
 </body>
+
 </html>

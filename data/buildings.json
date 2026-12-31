@@ -1,0 +1,25 @@
+{
+  "subtitle": "Traditional Farm Buildings",
+  "heading": "Model Farm Buildings",
+  "intro": "Our collection includes traditional barns, cattle sheds, machinery workshops, grain stores and rural outbuildings.\n\nEach building is designed to reflect the character of Britain's agricultural landscape and can be customised to suit your layout.",
+  "items": [
+    {
+      "show": true,
+      "image": "/images/home-farm-collection.jpg",
+      "title": "The Home Farm Collection (FC-001)",
+      "scale": "1:32",
+      "dimensions": "Customisable layout footprint",
+      "description": "Traditional barns, machinery sheds and working farmyard buildings.",
+      "status": "In Development"
+    },
+    {
+      "show": true,
+      "image": "/images/cherrytreefarm.jpg",
+      "title": "Cherry Tree Farm Courtyard (FC-002)",
+      "scale": "1:32",
+      "dimensions": "Enclosed farmyard arrangement",
+      "description": "Traditional agricultural buildings arranged around a central courtyard.",
+      "status": "In Development"
+    }
+  ]
+}
