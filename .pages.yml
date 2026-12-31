@@ -1,0 +1,245 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: home_page
+    label: Home Page
+    path: data/home.json
+    type: file
+    fields:
+      - name: established
+        label: Top Established Line
+        type: string
+      - name: brandTitle
+        label: Studio Name
+        type: string
+      - name: brandTagline
+        label: Studio Tagline
+        type: string
+      - name: socialLinks
+        label: Social Media Links
+        type: object
+        fields:
+          - name: instagram
+            label: Instagram URL
+            type: string
+          - name: pinterest
+            label: Pinterest URL
+            type: string
+          - name: youtube
+            label: YouTube URL
+            type: string
+      - name: navigation
+        label: Navigation Bar Links (Show / Hide)
+        type: object
+        fields:
+          - name: showHome
+            label: Show "Home"
+            type: boolean
+          - name: showBuildings
+            label: Show "Buildings"
+            type: boolean
+          - name: showMachinery
+            label: Show "Machinery"
+            type: boolean
+          - name: showCommissions
+            label: Show "Commissions"
+            type: boolean
+          - name: showGallery
+            label: Show "Gallery"
+            type: boolean
+          - name: showContact
+            label: Show "Contact"
+            type: boolean
+      - name: hero
+        label: Hero Banner Section
+        type: object
+        fields:
+          - name: show
+            label: Show Hero Section
+            type: boolean
+          - name: heading
+            label: Hero Heading
+            type: string
+          - name: subtext
+            label: Hero Subtext
+            type: text
+      - name: intro
+        label: Intro Section ("Explore The Collection")
+        type: object
+        fields:
+          - name: show
+            label: Show Intro Section
+            type: boolean
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Paragraphs
+            type: text
+      - name: categoryCards
+        label: Collection Cards (Buildings, Machinery, Commissions)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show Card
+            type: boolean
+          - name: title
+            label: Card Title
+            type: string
+          - name: description
+            label: Card Description
+            type: text
+          - name: linkText
+            label: Link Text
+            type: string
+          - name: linkUrl
+            label: Page Link (e.g. buildings.html)
+            type: string
+      - name: featuredProjects
+        label: Featured Projects (+ Add New Project)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show Project on Site
+            type: boolean
+          - name: themeClass
+            label: Style Theme (home-farm or cherry-tree)
+            type: string
+          - name: label
+            label: Top Eyebrow Label
+            type: string
+          - name: title
+            label: Project Name
+            type: string
+          - name: subtitle
+            label: Project Code & Subtitle
+            type: string
+          - name: leftImage
+            label: Left Image (Artist's Impression)
+            type: image
+          - name: leftCaption
+            label: Left Image Caption
+            type: string
+          - name: rightImage
+            label: Right Image (3D / Finished Model)
+            type: image
+          - name: rightCaption
+            label: Right Image Caption
+            type: string
+          - name: description
+            label: Project Description
+            type: text
+          - name: status
+            label: Status Badge (e.g. IN DEVELOPMENT | FC-001)
+            type: string
+          - name: buttonText
+            label: Button Text
+            type: string
+          - name: buttonUrl
+            label: Button Link
+            type: string
+      - name: process
+        label: Craft Process Timeline
+        type: object
+        fields:
+          - name: show
+            label: Show Process Section
+            type: boolean
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: intro
+            label: Section Intro
+            type: text
+          - name: steps
+            label: Process Steps
+            type: object
+            list: true
+            fields:
+              - name: number
+                label: Step Number
+                type: string
+              - name: title
+                label: Step Title
+                type: string
+              - name: description
+                label: Step Description
+                type: text
+      - name: quote
+        label: Bottom Quote Section
+        type: object
+        fields:
+          - name: show
+            label: Show Quote Section
+            type: boolean
+          - name: text
+            label: Quote Text
+            type: string
+
+  - name: gallery_page
+    label: Gallery Page
+    path: data/gallery.json
+    type: file
+    fields:
+      - name: heading
+        label: Page Heading
+        type: string
+      - name: intro
+        label: Intro Paragraph
+        type: text
+      - name: photos
+        label: Gallery Photos (+ Add Photo)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show Photo
+            type: boolean
+          - name: image
+            label: Photo
+            type: image
+          - name: title
+            label: Model / Project Name
+            type: string
+          - name: caption
+            label: Caption / Scale
+            type: string
+
+  - name: machinery_page
+    label: Machinery Page
+    path: data/machinery.json
+    type: file
+    fields:
+      - name: heading
+        label: Page Heading
+        type: string
+      - name: intro
+        label: Intro Paragraphs
+        type: text
+      - name: items
+        label: Machinery Models (+ Add Model)
+        type: object
+        list: true
+        fields:
+          - name: show
+            label: Show Model
+            type: boolean
+          - name: image
+            label: Model Photo
+            type: image
+          - name: title
+            label: Model Name
+            type: string
+          - name: scale
+            label: Scale (e.g. 1:32)
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: status
+            label: Status (e.g. In Development / Available)
+            type: string
