@@ -1,57 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Gallery | FarmCraft Models</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | FarmCraft Models</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link
+        href="https://googleapis.com"
+        rel="stylesheet">
 </head>
+
 <body>
 
-<header>
+    <header>
+        <p id="brand-est" class="est">ESTABLISHED 2026</p>
+        <h1 id="brand-title">FarmCraft Models</h1>
+        <p class="subtitle">Gallery</p>
+    </header>
 
-<p class="est">ESTABLISHED 2026</p>
+    <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="machinery.html">Machinery</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
 
-<h1>FarmCraft Models</h1>
+    <section class="content">
+        <h2 id="gallery-heading">Gallery</h2>
+        <p id="gallery-intro">Photographs of current projects and completed models.</p>
+        <div id="gallery-grid" class="cards"></div>
+    </section>
 
-<p class="subtitle">
-Gallery
-</p>
+    <footer>
+        <p id="footer-title">FarmCraft Models</p>
+        <p id="footer-tagline">Britain's Countryside In Miniature</p>
+    </footer>
 
-</header>
+    <script>
+      const cleanPath = (src) => src ? src.replace(/^\//, '') : '';
 
-<nav>
+      fetch('./data/home.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(home => {
+          if (home.established) document.getElementById('brand-est').textContent = home.established;
+          if (home.brandTitle) {
+            document.getElementById('brand-title').textContent = home.brandTitle;
+            document.getElementById('footer-title').textContent = home.brandTitle;
+          }
+          if (home.brandTagline) document.getElementById('footer-tagline').textContent = home.brandTagline;
+          if (home.navigation) {
+            const n = home.navigation;
+            document.getElementById('main-nav').innerHTML = [
+              n.showHome !== false ? '<a href="index.html">Home</a>' : '',
+              n.showBuildings ? '<a href="buildings.html">Buildings</a>' : '',
+              n.showMachinery !== false ? '<a href="machinery.html">Machinery</a>' : '',
+              n.showCommissions ? '<a href="commissions.html">Commissions</a>' : '',
+              n.showGallery !== false ? '<a href="gallery.html">Gallery</a>' : '',
+              n.showContact ? '<a href="contact.html">Contact</a>' : ''
+            ].join('');
+          }
+        });
 
-<a href="index.html">Home</a>
-<a href="buildings.html">Buildings</a>
-<a href="machinery.html">Machinery</a>
-<a href="commissions.html">Commissions</a>
-<a href="gallery.html">Gallery</a>
-<a href="contact.html">Contact</a>
+      fetch('./data/gallery.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(data => {
+          if (data.heading) document.getElementById('gallery-heading').textContent = data.heading;
+          if (data.intro) document.getElementById('gallery-intro').textContent = data.intro;
 
-</nav>
-
-<section class="content">
-
-    <h2>Gallery</h2>
-
-    <p>
-        Photographs of current projects and completed models
-        will be added here soon.
-    </p>
-
-</section>
-
-<footer>
-
-<p>FarmCraft Models</p>
-<p>Britain's Countryside In Miniature</p>
-
-</footer>
+          const grid = document.getElementById('gallery-grid');
+          if (grid && Array.isArray(data.photos)) {
+            grid.innerHTML = data.photos
+              .filter(item => item.show !== false)
+              .map(item => `
+                <figure class="card">
+                  ${item.image ? `<img src="${cleanPath(item.image)}" alt="${item.title || ''}" loading="lazy" style="width:100%;height:auto;display:block;margin-bottom:0.75rem;">` : ''}
+                  <figcaption>
+                    <h3>${item.title || ''}</h3>
+                    ${item.caption ? `<p>${item.caption}</p>` : ''}
+                  </figcaption>
+                </figure>`).join('');
+          }
+        });
+    </script>
 
 </body>
+
 </html>

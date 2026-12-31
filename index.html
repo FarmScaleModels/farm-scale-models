@@ -2,57 +2,42 @@
 <html lang="en">
 
 <head>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>FarmCraft Models</title>
-
     <link rel="stylesheet" href="css/style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:wght@400;500&display=swap"
+        href="https://googleapis.com"
         rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    <link rel="stylesheet" href="https://cloudflare.com">
 </head>
 
 <body>
 
     <header>
-
-        <p class="est">
-            ESTABLISHED 2026
-        </p>
+        <p id="brand-est" class="est">ESTABLISHED 2026</p>
 
         <div class="header-content">
-            <h1>FarmCraft Models</h1>
-            <p>Britain's Countryside in Miniature</p>
+            <h1 id="brand-title">FarmCraft Models</h1>
+            <p id="brand-tagline">Britain's Countryside in Miniature</p>
         </div>
 
         <div class="social-links">
-
-            <a href="https://www.instagram.com/YOURUSERNAME" target="_blank">
+            <a id="top-ig" href="https://instagram.com" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
             </a>
-
-            <a href="https://www.pinterest.com/YOURUSERNAME" target="_blank">
+            <a id="top-pin" href="https://pinterest.com" target="_blank" aria-label="Pinterest">
                 <i class="fa-brands fa-pinterest"></i>
             </a>
-
-            <a href="https://www.youtube.com/@YOURCHANNEL" target="_blank">
+            <a id="top-yt" href="https://youtube.com" target="_blank" aria-label="YouTube">
                 <i class="fa-brands fa-youtube"></i>
             </a>
-
         </div>
-
     </header>
 
-    <nav>
+    <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="buildings.html">Buildings</a>
         <a href="machinery.html">Machinery</a>
@@ -61,329 +46,176 @@
         <a href="contact.html">Contact</a>
     </nav>
 
-    <section class="hero">
+    <section id="hero-section" class="hero">
         <div class="hero-text">
-            <h2>British Farm Buildings In Miniature</h2>
-
-            <p>
-                Inspired by rural architecture, agricultural heritage
-                and the working countryside.
-            </p>
+            <h2 id="hero-heading">British Farm Buildings In Miniature</h2>
+            <p id="hero-subtext">Inspired by rural architecture, agricultural heritage and the working countryside.</p>
         </div>
     </section>
 
-    <section class="content">
-
-        <h2>Explore The Collection</h2>
-
-        <p>
-            Inspired by the barns, machinery sheds and working farmyards
-            that have shaped Britain's countryside for generations.
-        </p>
-
-        <p>
-            Explore our collection of traditional farm buildings,
-            agricultural machinery and bespoke commissions.
-        </p>
-
+    <section id="intro-section" class="content">
+        <h2 id="intro-heading">Explore The Collection</h2>
+        <div id="intro-body"></div>
     </section>
 
-    <section class="cards">
+    <section id="cards-section" class="cards"></section>
 
-        <a href="buildings.html" class="card">
+    <div id="featured-projects"></div>
 
-            <h3>Farm Buildings</h3>
-
-            <p>
-                Traditional barns, cattle sheds, grain stores
-                and countryside workshops.
-            </p>
-
-            <p class="card-link">
-                View Collection →
-            </p>
-
-        </a>
-
-        <a href="machinery.html" class="card">
-
-            <h3>Model Machinery</h3>
-
-            <p>
-                Classic tractors, trailers and agricultural
-                equipment inspired by working farms.
-            </p>
-
-            <p class="card-link">
-                View Collection →
-            </p>
-
-        </a>
-
-        <a href="commissions.html" class="card">
-
-            <h3>Custom Commissions</h3>
-
-            <p>
-                Coming Soon
-
-                <br><br>
-
-                Custom-built models based on your own family
-                farm or estate.
-            </p>
-
-            <p class="card-link">
-                Learn More →
-            </p>
-
-        </a>
-
+    <section id="process-section" class="process">
+        <h2 id="process-heading">The Craft Behind The Model</h2>
+        <p id="process-intro" class="process-intro"></p>
+        <div id="process-timeline" class="timeline"></div>
     </section>
 
-    <!-- HOME FARM COLLECTION -->
-
-<section class="featured-project home-farm">
-
-    <div class="featured-container">
-
-        <p class="featured-label">
-            FROM THE DRAWING BOARD
-        </p>
-
-        <h2>The Home Farm Collection</h2>
-        <p class="featured-subtitle">
-    Project FC-001 | Traditional Farm Buildings
-</p>
-
-        <div class="project-comparison">
-
-    <figure>
-
-        <img
-            src="images/home-farm-impression.jpg"
-            alt="Artist's impression of the Home Farm Collection"
-            loading="lazy"
-        >
-
-        <figcaption>
-            Artist's Impression
-        </figcaption>
-
-    </figure>
-
-    <figure>
-
-        <img
-            src="images/home-farm-collection.jpg"
-            alt="Original 3D model of the Home Farm Collection"
-            loading="lazy"
-        >
-
-        <figcaption>
-            1:32 Digital Model
-        </figcaption>
-
-    </figure>
-
-</div>
-
-        <p class="featured-description">
-            Introducing the Home Farm Collection, our first
-            original series of digitally designed agricultural
-            buildings.
-
-            Inspired by the traditional barns, machinery sheds
-            and working farmyards of rural Britain, this
-            collection celebrates the character and craftsmanship
-            of Britain's agricultural heritage.
-
-            Currently in development, these models will be
-            refined through further 3D modelling and prototyping.
-        </p>
-
-        <p class="project-status">
-            IN DEVELOPMENT | FC-001
-        </p>
-
-        <br>
-
-        <a href="buildings.html" class="featured-button">
-            Explore The Collection →
-        </a>
-
-    </div>
-
-</section>
-<!-- CHERRY TREE FARM PROJECT -->
-
-<section class="featured-project cherry-tree">
-
-    <div class="featured-container">
-
-        <p class="featured-label">
-            LATEST FROM THE WORKSHOP
-        </p>
-
-        <h2>Cherry Tree Farm</h2>
-
-        <p class="featured-subtitle">
-            Project FC-002 | Traditional Farmyard
-        </p>
-
-
-<div class="project-comparison">
-
-    <figure>
-        <img
-            src="images/cherry-tree-farm-illustration.png"
-            alt="Illustrated Cherry Tree Farm"
-            loading="lazy"
-        >
-        <figcaption>
-            Artist's Impression
-        </figcaption>
-    </figure>
-
-    <figure>
-        <img
-            src="images/cherrytreefarm.jpg"
-            alt="Cherry Tree Farm 3D model"
-            loading="lazy"
-        >
-        <figcaption>
-            1:32 Digital Model
-        </figcaption>
-    </figure>
-
-</div>
-
-        <p class="featured-description">
-            Introducing Cherry Tree Farm, our latest
-            original 3D farmyard design.
-
-            Featuring a collection of traditional agricultural
-            buildings arranged around an enclosed courtyard,
-            this project explores the character and layout
-            of Britain's working farms.
-
-            Currently in development, Cherry Tree Farm
-            will be refined through further 3D modelling
-            and future prototyping.
-        </p>
-
-        <p class="project-status">
-            IN DEVELOPMENT | FC-002
-        </p>
-
-        <a href="buildings.html" class="featured-button">
-            Explore Our Farm Buildings →
-        </a>
-
-    </div>
-
-</section>
-
-    <section class="process">
-
-        <h2>The Craft Behind The Model</h2>
-
-        <p class="process-intro">
-            Every FarmCraft model begins as an idea before being
-            developed into a finished scale model.
-        </p>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-
-                <div class="timeline-number">1</div>
-
-                <h3>Research</h3>
-
-                <p>
-                    Gathering references, measurements and photographs
-                    from real agricultural buildings and landscapes.
-                </p>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-number">2</div>
-
-                <h3>3D Modelling</h3>
-
-                <p>
-                    Creating digital models to ensure accurate scale
-                    and proportions.
-                </p>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-number">3</div>
-
-                <h3>Prototyping</h3>
-
-                <p>
-                    Building card prototypes and test assemblies to
-                    refine the design.
-                </p>
-
-            </div>
-
-            <div class="timeline-item">
-
-                <div class="timeline-number">4</div>
-
-                <h3>Finishing</h3>
-
-                <p>
-                    Producing the final model ready for display,
-                    collection or layout use.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="quote">
-        <p>
-            "Built by hand. Inspired by tradition."
-        </p>
+    <section id="quote-section" class="quote">
+        <p id="quote-text">"Built by hand. Inspired by tradition."</p>
     </section>
 
     <footer>
+        <p id="footer-title">FarmCraft Models</p>
+        <p id="footer-tagline">Britain's Countryside in Miniature</p>
 
-    <p>FarmCraft Models</p>
-    <p>Britain's Countryside in Miniature</p>
+        <div class="footer-social">
+            <a id="bot-ig" href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a id="bot-pin" href="https://pinterest.com" target="_blank" aria-label="Pinterest">
+                <i class="fa-brands fa-pinterest"></i>
+            </a>
+            <a id="bot-yt" href="https://youtube.com" target="_blank" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+        </div>
 
-    <div class="footer-social">
+        <p class="copyright">© 2026 FarmCraft Models</p>
+    </footer>
 
-        <a href="https://www.instagram.com/YOURUSERNAME" target="_blank">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
+    <script>
+      const cleanPath = (src) => src ? src.replace(/^\//, '') : '';
 
-        <a href="https://www.pinterest.com/YOURUSERNAME" target="_blank">
-            <i class="fa-brands fa-pinterest"></i>
-        </a>
+      fetch('./data/home.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(data => {
+          if (data.established) document.getElementById('brand-est').textContent = data.established;
+          if (data.brandTitle) {
+            document.getElementById('brand-title').textContent = data.brandTitle;
+            document.getElementById('footer-title').textContent = data.brandTitle;
+          }
+          if (data.brandTagline) {
+            document.getElementById('brand-tagline').textContent = data.brandTagline;
+            document.getElementById('footer-tagline').textContent = data.brandTagline;
+          }
 
-        <a href="https://www.youtube.com/@YOURCHANNEL" target="_blank">
-            <i class="fa-brands fa-youtube"></i>
-        </a>
+          if (data.socialLinks) {
+            if (data.socialLinks.instagram) {
+              document.getElementById('top-ig').href = data.socialLinks.instagram;
+              document.getElementById('bot-ig').href = data.socialLinks.instagram;
+            }
+            if (data.socialLinks.pinterest) {
+              document.getElementById('top-pin').href = data.socialLinks.pinterest;
+              document.getElementById('bot-pin').href = data.socialLinks.pinterest;
+            }
+            if (data.socialLinks.youtube) {
+              document.getElementById('top-yt').href = data.socialLinks.youtube;
+              document.getElementById('bot-yt').href = data.socialLinks.youtube;
+            }
+          }
 
-    </div>
+          if (data.navigation) {
+            const n = data.navigation;
+            document.getElementById('main-nav').innerHTML = [
+              n.showHome !== false ? '<a href="index.html">Home</a>' : '',
+              n.showBuildings ? '<a href="buildings.html">Buildings</a>' : '',
+              n.showMachinery !== false ? '<a href="machinery.html">Machinery</a>' : '',
+              n.showCommissions ? '<a href="commissions.html">Commissions</a>' : '',
+              n.showGallery !== false ? '<a href="gallery.html">Gallery</a>' : '',
+              n.showContact ? '<a href="contact.html">Contact</a>' : ''
+            ].join('');
+          }
 
-    <p class="copyright">
-        © 2026 FarmCraft Models
-    </p>
+          if (data.hero) {
+            const hEl = document.getElementById('hero-section');
+            if (data.hero.show === false) hEl.style.display = 'none';
+            else {
+              if (data.hero.heading) document.getElementById('hero-heading').textContent = data.hero.heading;
+              if (data.hero.subtext) document.getElementById('hero-subtext').textContent = data.hero.subtext;
+            }
+          }
 
-</footer>
+          if (data.intro) {
+            const iEl = document.getElementById('intro-section');
+            if (data.intro.show === false) iEl.style.display = 'none';
+            else {
+              if (data.intro.heading) document.getElementById('intro-heading').textContent = data.intro.heading;
+              if (data.intro.body) {
+                document.getElementById('intro-body').innerHTML = data.intro.body.split(/\n\s*\n/).map(p => `<p>${p}</p>`).join('');
+              }
+            }
+          }
+
+          if (Array.isArray(data.categoryCards)) {
+            document.getElementById('cards-section').innerHTML = data.categoryCards
+              .filter(c => c.show !== false)
+              .map(c => `
+                <a href="${c.linkUrl || '#'}" class="card">
+                  <h3>${c.title || ''}</h3>
+                  <p>${(c.description || '').replace(/\n\s*\n/g, '<br><br>')}</p>
+                  <p class="card-link">${c.linkText || ''}</p>
+                </a>`).join('');
+          }
+
+          if (Array.isArray(data.featuredProjects)) {
+            document.getElementById('featured-projects').innerHTML = data.featuredProjects
+              .filter(p => p.show !== false)
+              .map(p => `
+                <section class="featured-project ${p.themeClass || 'home-farm'}">
+                  <div class="featured-container">
+                    <p class="featured-label">${p.label || ''}</p>
+                    <h2>${p.title || ''}</h2>
+                    <p class="featured-subtitle">${p.subtitle || ''}</p>
+                    <div class="project-comparison">
+                      <figure>
+                        <img src="${cleanPath(p.leftImage)}" alt="${p.leftCaption || ''}" loading="lazy">
+                        <figcaption>${p.leftCaption || ''}</figcaption>
+                      </figure>
+                      <figure>
+                        <img src="${cleanPath(p.rightImage)}" alt="${p.rightCaption || ''}" loading="lazy">
+                        <figcaption>${p.rightCaption || ''}</figcaption>
+                      </figure>
+                    </div>
+                    <p class="featured-description">${(p.description || '').replace(/\n\s*\n/g, '<br><br>')}</p>
+                    <p class="project-status">${p.status || ''}</p>
+                    <br>
+                    <a href="${p.buttonUrl || 'buildings.html'}" class="featured-button">${p.buttonText || ''}</a>
+                  </div>
+                </section>`).join('');
+          }
+
+          if (data.process) {
+            const pEl = document.getElementById('process-section');
+            if (data.process.show === false) pEl.style.display = 'none';
+            else {
+              if (data.process.heading) document.getElementById('process-heading').textContent = data.process.heading;
+              if (data.process.intro) document.getElementById('process-intro').textContent = data.process.intro;
+              if (Array.isArray(data.process.steps)) {
+                document.getElementById('process-timeline').innerHTML = data.process.steps.map(s => `
+                  <div class="timeline-item">
+                    <div class="timeline-number">${s.number || ''}</div>
+                    <h3>${s.title || ''}</h3>
+                    <p>${s.description || ''}</p>
+                  </div>`).join('');
+              }
+            }
+          }
+
+          if (data.quote) {
+            const qEl = document.getElementById('quote-section');
+            if (data.quote.show === false) qEl.style.display = 'none';
+            else if (data.quote.text) document.getElementById('quote-text').textContent = data.quote.text;
+          }
+        });
+    </script>
 
 </body>
-
 </html>
