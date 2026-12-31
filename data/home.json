@@ -9,13 +9,13 @@
   },
   "navigation": {
     "showHome": true,
-    "showBuildings": true,
-    "showMachinery": true,
-    "showCommissions": true,
+    "showBuildings": false,
+    "showMachinery": false,
+    "showCommissions": false,
     "showGallery": true,
     "showContact": true
   },
-   "hero": {
+  "hero": {
     "show": true,
     "backgroundImage": "/images/hills.jpeg",
     "heading": "British Farm Buildings In Miniature",
@@ -86,10 +86,26 @@
     "heading": "The Craft Behind The Model",
     "intro": "Every FarmCraft model begins as an idea before being developed into a finished scale model.",
     "steps": [
-      { "number": "1", "title": "Research", "description": "Gathering references, measurements and photographs from real agricultural buildings and landscapes." },
-      { "number": "2", "title": "3D Modelling", "description": "Creating digital models to ensure accurate scale and proportions." },
-      { "number": "3", "title": "Prototyping", "description": "Building card prototypes and test assemblies to refine the design." },
-      { "number": "4", "title": "Finishing", "description": "Producing the final model ready for display, collection or layout use." }
+      {
+        "number": "1",
+        "title": "Research",
+        "description": "Gathering references, measurements and photographs from real agricultural buildings and landscapes."
+      },
+      {
+        "number": "2",
+        "title": "3D Modelling",
+        "description": "Creating digital models to ensure accurate scale and proportions."
+      },
+      {
+        "number": "3",
+        "title": "Prototyping",
+        "description": "Building card prototypes and test assemblies to refine the design."
+      },
+      {
+        "number": "4",
+        "title": "Finishing",
+        "description": "Producing the final model ready for display, collection or layout use."
+      }
     ]
   },
   "quote": {
